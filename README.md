@@ -1,5 +1,7 @@
 ### Systems that run real businesses
 
+I am John T. Smith. My record, with dates and counts, is at [executionleader.com](https://executionleader.com/?utm_source=github).
+
 I own and operate a remodeling company and a tech firm. Everything here is a clean, public version of something I built first to run my own companies, with my own payroll depending on it.
 
 **Start here:** [operator-stack](https://github.com/midcityhandyman/operator-stack) maps how two small service companies run on AI agents, and links to every repo below.
